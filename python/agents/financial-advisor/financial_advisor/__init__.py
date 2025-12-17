@@ -15,10 +15,9 @@
 """Financial coordinator: provide reasonable investment strategies"""
 
 import os
-
 import google.auth
 
-from . import agent  # noqa: F401
+# from . import agent  # noqa: F401  # <-- disable for now
 
 _, project_id = google.auth.default()
 os.environ.setdefault("GOOGLE_CLOUD_PROJECT", project_id)
